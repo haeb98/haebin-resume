@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>김해빈 · Haebin Kim — AI 서비스 기획자</title>
+    <meta name="description"
+          content="AI 모델 설계와 서비스 기획 역량을 보유한 AI 서비스 기획자 김해빈의 이력서/포트폴리오입니다. LLM · RAG · Multi-Agent · MLOps."/>
+    <meta name="author" content="Haebin Kim"/>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="김해빈 · Haebin Kim — AI 서비스 기획자"/>
+    <meta property="og:description" content="AI 모델 설계와 서비스 기획을 함께 하는 AI 서비스 기획자 포트폴리오"/>
+    <meta property="og:image" content="assets/img/profile.jpg"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap"
+          rel="stylesheet"/>
+    <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<!-- Floating theme toggle (헤더 제거 → 우측 상단 플로팅) -->
+<button class="theme-toggle floating" id="themeToggle" aria-label="라이트/다크 모드 전환" aria-pressed="true">
+    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path fill="currentColor"
+              d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM11 1h2v3h-2V1Zm0 19h2v3h-2v-3ZM3.5 4.9l1.4-1.4 2.1 2.1L5.6 7 3.5 4.9Zm13.5 13.5 1.4-1.4 2.1 2.1-1.4 1.4-2.1-2.1ZM20 11h3v2h-3v-2ZM1 11h3v2H1v-2Zm18.1-6.1 1.4 1.4-2.1 2.1-1.4-1.4 2.1-2.1ZM5.6 17l1.4 1.4-2.1 2.1-1.4-1.4L5.6 17Z"/>
+    </svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <path fill="currentColor"
+              d="M12.1 22c-5.5 0-10-4.5-10-10 0-4.6 3.1-8.5 7.5-9.7-.6 1.4-.9 2.9-.9 4.4a9.3 9.3 0 0 0 12.6 8.7A10 10 0 0 1 12.1 22Z"/>
+    </svg>
+</button>
+
+<main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-inner">
+            <p class="hero-eyebrow reveal">AI / ML Engineer</p>
+            <h1 class="hero-title reveal">
+                김해빈<span class="hero-en">Haebin&nbsp;Kim</span>
+            </h1>
+            <p class="hero-role reveal">
+                <span>LLM</span><span>RAG</span><span>Multi-Agent</span><span>MLOps</span>
+            </p>
+            <p class="hero-lead reveal">
+                <span class="nowrap">AI 모델을 직접 <strong>만들고, 학습시키고, 배포하며</strong> 성장해욌습니다.</span>
+                <span class="nowrap">ML/DL 모델의 최적화부터 LLM·RAG 기반 멀티 에이전트의 설계까지,</span>
+                <span class="nowrap"><strong>새로운 기술을 빠르게 배우고 서비스화 하는 것</strong>이 저의 강점입니다.</span>
+            </p>
+
+            <ul class="hero-stats reveal" aria-label="핵심 성향">
+                <li><strong>끝까지</strong><span>설계부터 배포까지 완주</span></li>
+                <li><strong>실험 지향</strong><span>가설을 데이터로 검증</span></li>
+                <li><strong>빠른 학습</strong><span>새 기술 습득·적용</span></li>
+                <li><strong>협업 리딩</strong><span>기획·개발 잇는 소통</span></li>
+            </ul>
+
+            <nav class="hero-nav reveal" aria-label="섹션 이동">
+                <a class="btn btn-primary" href="#projects">대표 프로젝트 →</a>
+                <a class="btn btn-ghost" href="#about">소개</a>
+                <a class="btn btn-ghost" href="#skills">핵심역량</a>
+                <a class="btn btn-ghost" href="#contact">연락처</a>
+            </nav>
+
+            <div class="hero-links reveal">
+                <a href="https://github.com/haeb98" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                        <path fill="currentColor"
+                              d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/>
+                    </svg>
+                    github.com/haeb98
+                </a>
+                <a href="mailto:nice2pinky@gmail.com">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                        <path fill="currentColor"
+                              d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.6L19.8 6H4.2ZM20 7.6l-7.42 5.32a1 1 0 0 1-1.16 0L4 7.6V18h16V7.6Z"/>
+                    </svg>
+                    nice2pinky@gmail.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-kicker">01 · Introduction</span>
+                <h2 class="section-title">소개</h2>
+            </header>
+
+            <div class="about-grid">
+                <aside class="about-card reveal">
+                    <img class="about-photo" src="assets/img/profile.jpg" alt="김해빈 프로필 사진" width="128" height="128"/>
+                    <h3 class="about-name">김해빈 <span>Haebin Kim</span></h3>
+                    <p class="about-birth">1998.12.03</p>
+                    <p class="about-bio">
+                        바이오 연구개발에서 출발해 AI/ML 엔지니어링으로 넘어온 개발자입니다.
+                        씨젠에서 연구·기획 실무를, 대학원에서 LLM·멀티 에이전트 연구를 거치며,
+                        모델을 직접 설계·학습·서빙하고 연구를 실서비스로 잇는 역량을 쌓아왔습니다.
+                    </p>
+                    <div class="about-links">
+                        <a class="chip" href="https://github.com/haeb98" target="_blank" rel="noopener">github.com/haeb98</a>
+                        <a class="chip" href="mailto:nice2pinky@gmail.com">nice2pinky@gmail.com</a>
+                    </div>
+                </aside>
+
+                <div class="about-timeline">
+                    <div class="tl-block reveal">
+                        <h3 class="tl-heading">🎓 Education</h3>
+                        <ul class="tl-list">
+                            <li><span class="tl-date">2026.02</span>
+                                <div><strong>서강대학교 AI·SW 대학원</strong> 데이터사이언스·인공지능 석사 졸업<em>논문: 바이오 실험 프로토콜 생성 멀티
+                                    에이전트 프레임워크 제안</em></div>
+                            </li>
+                            <li><span class="tl-date">2021.08</span>
+                                <div><strong>연세대학교</strong> 바이오융합공학 학사 졸업</div>
+                            </li>
+                            <li><span class="tl-date">2017.02</span>
+                                <div><strong>고양외국어고등학교</strong> 영어과 졸업</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tl-block reveal">
+                        <h3 class="tl-heading">💼 Experience</h3>
+                        <ul class="tl-list">
+                            <li><span class="tl-date">'22.12–'24.08</span>
+                                <div><strong>씨젠(Seegene) 인실리코 기획팀</strong><em>온프레미스 시스템 클라우드 전환 기획 · UX/UI 설계 · 운영 이슈
+                                    관리</em></div>
+                            </li>
+                            <li><span class="tl-date">'21.07–'22.12</span>
+                                <div><strong>씨젠(Seegene) FDA 연구개발팀</strong><em>논문 리서치 · 실험 데이터 분석 · 코로나 진단키트 개발 및 허가 문서
+                                    작성</em></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tl-block reveal">
+                        <h3 class="tl-heading">🏆 Awards & Activities</h3>
+                        <ul class="tl-badges">
+                            <li>AI Hellothon 2024 본선 진출</li>
+                            <li>LG Aimers 7기 해커톤 본선 진출</li>
+                            <li>엔코아 플레이데이터 AI 부트캠프 수료</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-kicker">02 · Competencies</span>
+                <h2 class="section-title">핵심역량</h2>
+            </header>
+
+            <div class="skill-grid">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">🧠</div>
+                    <h3>AI &amp; LLM Engineering</h3>
+                    <p class="skill-sub">AI 모델 설계 및 성능 최적화</p>
+                    <ul class="skill-domains">
+                        <li>ML 기반 추천 시스템 구현</li>
+                        <li>DL 기반 이미지 분류·시계열 예측·NLP</li>
+                        <li>LLM 기반 RAG 챗봇·멀티 에이전트 프레임워크</li>
+                    </ul>
+                    <div class="tags">
+                        <span>PyTorch</span><span>TensorFlow</span><span>HuggingFace</span><span>Transformers</span><span>LangChain</span><span>LangGraph</span>
+                    </div>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>AI Service Operations &amp; MLOps</h3>
+                    <p class="skill-sub">AI 서비스 배포·운영 End-to-End</p>
+                    <ul class="skill-domains">
+                        <li>MLflow 기반 모델 실험·버전 관리</li>
+                        <li>FastAPI 기반 AI 추론 서버 구축</li>
+                        <li>AWS(S3·EC2·RDS) 운영 인프라 구성</li>
+                        <li>LLM 검증 파이프라인 설계</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Django</span><span>FastAPI</span><span>AWS</span><span>MLflow</span><span>Docker</span>
+                    </div>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="skill-icon">💡</div>
+                    <h3>Product Management</h3>
+                    <p class="skill-sub">실서비스 기획 및 프로젝트 리딩</p>
+                    <ul class="skill-domains">
+                        <li>유저 페인포인트 분석·요구사항 정의</li>
+                        <li>사용자 중심 UX/UI 설계, 데이터 플로우 설계</li>
+                        <li>단위 테스트 기획·QA, 애자일 프로젝트 리딩</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Figma</span><span>Miro</span><span>Notion</span><span>Slack</span><span>GitHub</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FEATURED PROJECTS ===================== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-kicker">03 · Featured Projects</span>
+                <h2 class="section-title">대표 프로젝트</h2>
+            </header>
+
+            <!-- Project 01 -->
+            <article class="project reveal">
+                <div class="project-head">
+                    <span class="project-no">01</span>
+                    <div class="tags">
+                        <span>웹서비스 기획</span><span>Azure Cloud</span><span>PM</span>
+                    </div>
+                </div>
+                <h3 class="project-title"><span class="project-emoji" aria-hidden="true">🧬</span>[씨젠] 유전체 데이터 분석
+                    웹서비스 기획</h3>
+
+                <div class="project-callout">
+                    <span class="callout-label">프로젝트 개요</span>
+                    <span class="nowrap">기존 사내의 유전체 분석 및 프라이머 디자인 시스템은 온프레미스 환경에서만 운영되어 외부 사용자에게 제공할 수 없는 한계가 존재했습니다.</span>
+                    <span class="nowrap"><strong>플랫폼 사업으로의 확장</strong>을 위해 위 시스템을 클라우드 기반 웹서비스로 전환하는 프로젝트의 초기 기획을 맡아,</span>
+                    <span class="nowrap">사용자 인터뷰로 페인포인트를 도출하고 <strong>신규 기능 기획·UX/UI 와이어프레임·데이터 플로우 설계·QA까지</strong> 서비스 기획 전반을 리딩했습니다.</span>
+                </div>
+
+                <dl class="project-meta">
+                    <div>
+                        <dt>기간</dt>
+                        <dd>2022.12 – 2024.08</dd>
+                    </div>
+                    <div>
+                        <dt>팀 구성</dt>
+                        <dd>기획 3인 / BE 3인 / 디자인·FE 외주</dd>
+                    </div>
+                    <div>
+                        <dt>담당</dt>
+                        <dd>서비스 기획 및 PM 리딩</dd>
+                    </div>
+                </dl>
+
+                <ul class="stats">
+                    <li><strong>220p</strong><span>규모 화면 설계·개발·QA 완료</span></li>
+                    <li><strong>On-prem → Cloud</strong><span>플랫폼 사업 전환 기획</span></li>
+                    <li><strong>3-party</strong><span>디자인·FE 외주 협업 리딩</span></li>
+                </ul>
+
+                <details class="project-more">
+                    <summary>담당 역할 · 주요 기획 사항 자세히 보기</summary>
+
+                    <div class="role-grid">
+                        <div class="role-item">
+                            <span class="role-tag">요구사항 정의</span>
+                            <p>연구원 <strong>사용자 인터뷰</strong>로 온프레미스 운영의 페인포인트를 도출해 개선 요구사항으로 구조화</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">기획·설계</span>
+                            <p>신규 기능 기획, <strong>UX/UI 와이어프레임</strong> 디자인, 화면 간 <strong>데이터 플로우 설계</strong></p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">협업 리딩</span>
+                            <p>디자이너·FE 외주업체와 <strong>일정 관리</strong> 및 개발 프로세스 조율, 커뮤니케이션 허브 역할</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">품질 관리</span>
+                            <p><strong>220p 규모</strong> 화면을 직접 QA하고, 모듈 BE 재구현으로 구동 시간 단축·불필요 로깅 제거</p>
+                        </div>
+                    </div>
+
+                    <h4 class="project-subhead">주요 기획 사항</h4>
+                    <div class="plan-grid">
+                        <div class="plan-item">
+                            <span class="plan-no">01</span>
+                            <p>모듈 구동 상태·실패 원인을 <strong>직관적으로 시각화</strong>하고, 재구동을 위한 <strong>버전 관리</strong> 화면 및 히스토리
+                                기록·추출이 가능한 “디자인 노트” 기능 기획</p>
+                        </div>
+                        <div class="plan-item">
+                            <span class="plan-no">02</span>
+                            <p>웹 화면에서 데이터 수정 시 <strong>태그화·즉시 반영</strong>으로 다운로드·수정·공유 프로세스를 생략하고, 실시간 동기화·알림으로 <strong>Trackable</strong>하게
+                                설계</p>
+                        </div>
+                        <div class="plan-item">
+                            <span class="plan-no">03</span>
+                            <p>데이터 특성을 고려한 <strong>차트·그래프</strong>를 구성하고, 유저 편의성을 위한
+                                <strong>Drag&amp;Drop·Scroll·Pop-up</strong> 등 인터랙션 배치</p>
+                        </div>
+                    </div>
+                </details>
+
+                <p class="project-note">※ 사내 프로젝트로 공개 저장소는 제공되지 않습니다.</p>
+            </article>
+
+            <!-- Project 02 -->
+            <article class="project reveal">
+                <div class="project-head">
+                    <span class="project-no">02</span>
+                    <div class="tags">
+                        <span>LLM</span><span>RAG</span><span>LangGraph</span>
+                    </div>
+                </div>
+                <h3 class="project-title"><span class="project-emoji" aria-hidden="true">🔬</span>[석사 논문] 바이오 프로토콜 생성을 위한
+                    멀티 에이전트 프레임워크 제안</h3>
+
+                <div class="project-callout">
+                    <span class="callout-label">프로젝트 개요</span>
+                    <span class="nowrap">바이오 논문의 Methods만으로는 실험 재현에 한계가 있으며, 실험 프로토콜 생성의 인적·시간적 소모로 인해 바이오 연구의 <strong>재현성 위기</strong>가 발생합니다.</span>
+                    <span class="nowrap">실험 프로토콜 생성에 단일 LLM을 사용 시, 재료·조건을 지어내는 <strong>심각한 할루시네이션</strong>과 <strong>단계 누락</strong> 문제를 목격했습니다.</span>
+                    <span class="nowrap">이에 실험 프로토콜 작성 프로세스를 <strong>계획 → 구조화 → 작성</strong>의 계층으로 분해하는 멀티 에이전트 구조를 설계하고,</span>
+                    <span class="nowrap">각 출력을 <strong>Chain-of-Verification + ReAct 방식으로 검증</strong>하는 프레임워크를 제안했습니다.</span>
+                </div>
+
+                <dl class="project-meta">
+                    <div>
+                        <dt>기간</dt>
+                        <dd>2025.07 – 2026.01 (논문 초고 완성)</dd>
+                    </div>
+                    <div>
+                        <dt>기여</dt>
+                        <dd>개인 연구 (설계·구현 100%)</dd>
+                    </div>
+                    <div>
+                        <dt>솔루션</dt>
+                        <dd>LangGraph 5-agent + RAG Grounding + CoVe 검증</dd>
+                    </div>
+                </dl>
+
+                <ul class="stats">
+                    <li><strong>0.494 → 0.816</strong><span>Step-F1 (단일 LLM → 멀티에이전트 계층 분해)</span></li>
+                    <li><strong>0.415 → 0.456</strong><span>재료 매칭 IOU (CoVe 검증 적용 후)</span></li>
+                    <li><strong>5-agent</strong><span>계층 분해 파이프라인 설계</span></li>
+                </ul>
+
+                <details class="project-more">
+                    <summary>에이전트 설계 · 성능 개선 과정 자세히 보기</summary>
+
+                    <div class="role-grid">
+                        <div class="role-item">
+                            <span class="role-tag">문제 정의</span>
+                            <p>Methods를 실행 가능한 IR로 바꾸는 문제를 <strong>Protocol→Task→Step→Action</strong> 계층으로 정형화</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">에이전트 설계</span>
+                            <p><strong>LangGraph</strong>로 Planner·Extractor·Verifier·Writer <strong>5개 노드</strong>를 상태
+                                기반 워크플로우로 오케스트레이션</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">RAG · 검증</span>
+                            <p><code>Sentence-Transformers</code>+<code>FAISS</code>로 Methods 근거를 검색하고 <strong>Chain-of-Verification</strong>으로
+                                로컬/글로벌 판정 분리</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">평가 설계</span>
+                            <p><strong>Step-F1, Material·Condition Soft-IOU</strong>, Grounding 등 <strong>다층
+                                메트릭</strong>을 직접 설계하여
+                                정확도와 신뢰성 검증</p>
+                        </div>
+                    </div>
+
+                    <h4 class="project-subhead">에이전트 워크플로우</h4>
+                    <ol class="agent-flow">
+                        <li><span class="flow-node">Task Planner</span><span
+                                class="flow-desc">Methods에서 핵심 실험 태스크 추출</span></li>
+                        <li><span class="flow-node">Step Planner</span><span class="flow-desc">태스크를 단계별 절차로 구조화</span>
+                        </li>
+                        <li><span class="flow-node">Action Extractor</span><span class="flow-desc">각 단계를 원자적 액션(Add·Incubate…)·재료·조건으로 구조화</span>
+                        </li>
+                        <li><span class="flow-node">Verifier (ReAct)</span><span
+                                class="flow-desc">doc_search·RAG 등 도구를 스스로 선택·실행해 근거 기반으로 사실성 검증</span></li>
+                        <li><span class="flow-node">Writer</span><span class="flow-desc">구조화 IR → 자연어 프로토콜 생성</span>
+                        </li>
+                    </ol>
+
+                    <h4 class="project-subhead">가설 → 실험 → 검증으로 성능을 끌어올린 과정</h4>
+                    <ol class="improve-steps">
+                        <li><span class="step-metric">F1 0.494</span> 단일 프롬프트(P1) 베이스라인 — 낮은 Step 추출 정확도 확인</li>
+                        <li><span class="step-metric">환각 문제</span> 근거 없는 재료·조건 생성 → <strong>Verifier(ReAct)</strong>
+                            도입으로
+                            도구 기반 사실성 검증
+                        </li>
+                        <li><span class="step-metric">Precision↑</span> Task→Step→Action 계층 분해로 오추출을 단계별로 차단</li>
+                        <li><span class="step-metric">F1 0.816</span> 멀티에이전트 계층 분해(P5)로 <strong>Step-F1 81.6%</strong>까지
+                            개선
+                        </li>
+                    </ol>
+                </details>
+
+                <div class="project-links">
+                    <a class="btn btn-sm btn-primary" href="https://github.com/haeb98/BioProtocol" target="_blank"
+                       rel="noopener">GitHub 저장소 →</a>
+                </div>
+            </article>
+
+            <!-- Project 03 -->
+            <article class="project reveal">
+                <div class="project-head">
+                    <span class="project-no">03</span>
+                    <div class="tags">
+                        <span>BERT Fine-tuning</span><span>KeyBERT</span><span>FastAPI</span><span>AWS</span><span>CI/CD</span>
+                    </div>
+                </div>
+                <h3 class="project-title"><span class="project-emoji" aria-hidden="true">🏪</span>편ZIP — 편의점 신상품 리뷰 AI
+                    감성분석 서비스</h3>
+
+                <div class="project-callout">
+                    <span class="callout-label">프로젝트 개요</span>
+                    <span class="nowrap">편의점 신상품은 VoC가 활발하게 반영되는 분야임에도, 리뷰가 여러 채널에 분산되어 있으며 광고성 리뷰가 다수인 점을 발견했습니다.</span>
+                    <span class="nowrap">또한, <strong>“가격은 창렬이지만 완전 맛도리”</strong>처럼 한 문장에 맛·가격의 극성이 공존하거나, 신조어·유행어가 포함되어 있어 범용 감성분석 API로는 분리 평가할 수 없다고 판단하고, <strong>맛·가격에 특화된 감성분석 모델을 직접 파인튜닝</strong>해 감성 점수·키워드 리포트로 제공하는 웹서비스를 기획했습니다.</span>
+                </div>
+
+                <dl class="project-meta">
+                    <div>
+                        <dt>기간</dt>
+                        <dd>2025.02–03 (1차) · 현재 (2차 리팩터링 진행 중)</dd>
+                    </div>
+                    <div>
+                        <dt>팀 구성</dt>
+                        <dd>1차 4인 (팀장) / 2차 2인</dd>
+                    </div>
+                    <div>
+                        <dt>담당</dt>
+                        <dd>팀 리딩 + AI 모델 설계·학습·서빙 전담</dd>
+                    </div>
+                </dl>
+
+                <ul class="stats">
+                    <li><strong>0.522 → 0.898</strong><span>F1-score (약 72% 상대 향상)</span></li>
+                    <li><strong>+32.65%p</strong><span>커스텀 토크나이저 정확도 개선</span></li>
+                    <li><strong>2-server</strong><span>Web·추론 분리 아키텍처 설계</span></li>
+                </ul>
+
+                <details class="project-more">
+                    <summary>담당 역할 · 성능 개선 과정 자세히 보기</summary>
+
+                    <div class="role-grid">
+                        <div class="role-item">
+                            <span class="role-tag">데이터</span>
+                            <p>마켓컬리 리뷰 <strong>11.6만 건</strong> 수집 → 문장 분리 후 <strong>약 1만 건</strong> 도메인 라벨링 데이터셋 직접 구축
+                            </p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">모델링</span>
+                            <p>도메인 신조어를 반영한 <strong>커스텀 토크나이저</strong> 재학습 + <code>klue/bert-base</code> 파인튜닝</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">서빙·인프라</span>
+                            <p>Django(웹) ↔ <strong>FastAPI(추론)</strong> 분리 설계, AWS EB·EC2·RDS·S3 배포, GitHub Actions
+                                CI/CD</p>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-tag">서비스 설계</span>
+                            <p>확신도 임계값 필터링·<strong>콜드스타트 방어</strong> 등 “신뢰할 수 없는 점수를 노출하지 않는” 로직 설계</p>
+                        </div>
+                    </div>
+
+                    <h4 class="project-subhead">가설 → 실험 → 검증으로 성능을 끌어올린 과정</h4>
+                    <ol class="improve-steps">
+                        <li><span class="step-metric">F1 0.522</span> 4개 사전학습 모델 비교 → <code>klue/bert-base</code> 베이스라인
+                            선정
+                        </li>
+                        <li><span class="step-metric">Acc 0.83</span> 신조어가 <code>[UNK]</code>로 깨지는 문제 → 커스텀 토크나이저 재학습
+                            (0.50→0.83)
+                        </li>
+                        <li><span class="step-metric">F1 0.858</span> 낮은 Precision을 클래스 불균형으로 가설 → 다운샘플링·증강</li>
+                        <li><span class="step-metric">F1 0.866</span> 경계 케이스에 <strong>Focal Loss</strong> 적용해 학습 신호 집중
+                        </li>
+                        <li><span class="step-metric">F1 0.898</span> 오분류 202건을 모아 재학습 → 최종 맛 0.898 / 가격 0.900</li>
+                    </ol>
+
+                    <figure class="project-figure">
+                        <img src="assets/img/pyeonzip-architecture.png"
+                             alt="편ZIP 시스템 아키텍처: User → AWS EB(Nginx·Django) → FastAPI → HuggingFace, RDS"
+                             loading="lazy"/>
+                        <figcaption>Web(Django)과 AI 추론(FastAPI)을 분리해 모델 교체가 웹 배포에 영향을 주지 않는 구조로 설계</figcaption>
+                    </figure>
+                </details>
+
+                <div class="project-links">
+                    <a class="btn btn-sm btn-primary" href="https://github.com/haeb98/DA36-final-web-pzip-repo.git"
+                       target="_blank"
+                       rel="noopener">GitHub 저장소 →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===================== OTHER PROJECTS ===================== -->
+    <section class="section section-alt" id="others">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-kicker">04 · More Work</span>
+                <h2 class="section-title">기타 프로젝트</h2>
+            </header>
+
+            <div class="other-grid">
+                <article class="other-card reveal">
+                    <h3>ML 기반 와인 추천 서비스</h3>
+                    <div class="tags"><span>ML</span><span>추천 시스템</span><span>협업 필터링</span><span>EDA</span></div>
+                    <p><strong>Vivino</strong> 와인 사이트의 테이스팅 점수·리뷰 데이터를 크롤링·전처리해 ML 기반 와인 추천 시스템을 구현했습니다.
+                        와인 지식과 미각 경험을 축으로 사용자군을 <strong>와못알·와잘알·맛잘알</strong>로 세분화하고, 각 사용자군의 콜드스타트 정도에 맞춰
+                        <strong>회귀 기반 평점 예측 · 콘텐츠 기반 · 아이템 기반 협업 필터링</strong>으로 추천 전략을 차등 설계했습니다.</p>
+                    <div class="project-links">
+                        <a class="btn btn-sm btn-primary" href="https://github.com/haeb98/DA36_mini2_Dionysus.git"
+                           target="_blank" rel="noopener">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="other-card reveal">
+                    <h3>CNN 기반 탈모 단계 분류 서비스</h3>
+                    <div class="tags"><span>DL</span><span>CNN</span><span>데이터 증강/Fine-tuning</span></div>
+                    <p>두피 이미지 공공데이터를 활용해 탈모 단계를 분류하는 시스템을 구현했습니다. <strong>ResNet50 · EfficientNet-B0 ·
+                        MobileNetV2</strong> 등 CNN 모델의 성능을 비교 후, 중요 채널에 집중하는
+                        <strong>SE Layer</strong>를 더한 SE-ResNet50으로 accuracy 0.73→0.75 개선하고, 데이터 증강 및 파인튜닝으로 최종 <strong>accuracy
+                            0.81</strong> 확보했습니다.</p>
+                    <div class="project-links">
+                        <a class="btn btn-sm btn-primary" href="https://github.com/haeb98/DA36-mini3-hairwego.git"
+                           target="_blank" rel="noopener">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="other-card reveal">
+                    <h3>RAG 기반 약사 챗봇</h3>
+                    <div class="tags">
+                        <span>LLM</span><span>RAG</span><span>Vector DB</span><span>LangChain/LangSmith</span>
+                    </div>
+                    <p>임산부 복약 안내의 LLM 환각을 억제하기 위해 <strong>식약처 의약품 DB·DUR 정보</strong>로 Vector DB를 구축하고,
+                        <strong>LangChain</strong>으로 RAG 기반 응답 챗봇을 구현했습니다. 디버깅·평가에 <strong>LangSmith</strong> 활용하여 성능을
+                        검증했습니다.</p>
+                    <div class="project-links">
+                        <a class="btn btn-sm btn-primary" href="https://github.com/haeb98/DA36-mini4-AI-Pharmacist.git"
+                           target="_blank" rel="noopener">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="other-card reveal">
+                    <h3>식음업장 수요 예측 <span class="card-award">🏆 LG Aimers 7기 본선</span></h3>
+                    <div class="tags"><span>시계열 예측</span><span>NHiTS</span><span>EDA</span><span>데이터 전처리</span></div>
+                    <p>변동성·계절성이 큰 매출 데이터에 강한 <strong>NHiTS</strong>를 선택하고, 분포 비대칭에 <strong>log 변환·멀티 윈도우 검증</strong>을
+                        적용해 성능을 확보했습니다. 특히 EDA로 매장별 패턴 차이를 발견해 <strong>군집별 모델링</strong>을 함으로써 성능을 크게 향상(SMAPE −0.03)할 수
+                        있었습니다. 해커톤 참가자 총 2,570명 중 예선 29위·본선
+                        23위의 성적을 기록했습니다.</p>
+                    <div class="project-links">
+                        <a class="btn btn-sm btn-primary" href="https://github.com/haeb98/LG-Aimers" target="_blank"
+                           rel="noopener">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="other-card reveal">
+                    <h3>교육용 AI 라이어 게임 <span class="card-award">🏆 AI Hellothon 2024 본선</span></h3>
+                    <div class="tags"><span>LLM</span><span>sLLM</span><span>DeepFace</span></div>
+                    <p>Elice 생성형 AI <strong>Helpy Pro</strong>와 대결하는 교육용 온라인 라이어 게임을 기획했습니다. True/False 판단에 특화된
+                        <strong>sLLM</strong>과 표정 인식 모델 <strong>DeepFace</strong>를 적용해 게임 규칙을 설계했습니다.
+                    </p>
+                </article>
+
+                <article class="other-card reveal">
+                    <h3>청소년 비행 범죄 예측</h3>
+                    <div class="tags"><span>ARIMA</span><span>XGBoost</span><span>PCA</span></div>
+                    <p>교내 활동으로 청소년 비행·아동 학대·학교폭력 신고 건수 데이터 간 <strong>상관관계를 분석</strong>해 시계열 모델링을 수행했습니다. 특히
+                        <strong>PCA</strong>로 24시간을
+                        4개 시간 그룹으로 차원 축소해 성능을 크게 개선할 수 있었습니다.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+        <div class="container contact-inner reveal">
+            <span class="section-kicker">05 · Contact</span>
+            <h2 class="section-title">함께 만들 준비가 되어 있습니다</h2>
+            <p class="contact-lead">AI 서비스 기획·개발에 대한 어떤 이야기든 환영합니다.</p>
+            <div class="contact-actions">
+                <button class="btn btn-primary" id="copyMail" data-mail="nice2pinky@gmail.com">📧 nice2pinky@gmail.com
+                </button>
+                <a class="btn btn-ghost" href="https://github.com/haeb98" target="_blank" rel="noopener">GitHub
+                    @haeb98</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© 2026 Haebin Kim. Built with HTML · CSS · JavaScript.</p>
+        <a class="to-top" href="#top" aria-label="맨 위로">↑ Top</a>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
